@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ats-resumechecker.vercel.app/sitemap.xml
+Sitemap: https://ats-resume-checker.mr-gurusaran123.workers.dev/sitemap.xml
